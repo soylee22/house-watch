@@ -5,17 +5,17 @@
     "filter": {
       "town": "DIDCOT"
     },
-    "rows": 24675,
-    "expected_count": 24675,
-    "sha256": "5a116115e9fe23ae4720de190e4588ee0bc4d680802c0b7a8556653756819c6f",
+    "rows": 24755,
+    "expected_count": 24755,
+    "sha256": "9b5a84a5c91aff9cb44cdc60de71c26aa385a32f3f12b0d7a18808d537cfe869",
     "response_sha256": [
       "c892d64041c0ca1a92a350af5984f57446008d5d1e6b144963efcb29532b4ad4",
-      "a5a908f60631453b300b778db8e1aaef959a0f0d7cdebe53d858a5b069d51a14",
-      "5925d8277fa5f117b0c25975f6b94ae9f74496c35e5be36516bc86b329b16eb7",
-      "ff4cebf2971884ca30771557428e271fd36668aedeb7b03c54f2d7abd561e6ee",
-      "809aef7b288b1b7d1d32bb39373a80f9b9f3b125f8e836b54cb38d194d7d60cb"
+      "0856aec6cce568f2f49d1dc9f7dcee09dcfc1a5ae3b3c5b13e73a0a301a702bb",
+      "2b459bd4db422c9d5a84380281a7eeb8f9471c4f9e14720eb85d5b23cf2eae08",
+      "8f10a0bf1d672dc6f3bb8c7175c038cca4c06313acdaa728622ffea40045d650",
+      "fb54facdcfabd9d553dd3cc93771037385084aa549a55ba8bafcf752f8645f18"
     ],
-    "retrieved": "2026-11-23T19:28:45.955085+00:00",
+    "retrieved": "2026-12-07T21:03:09.157370+00:00",
     "format": "PPD column projection of official current linked-data records",
     "coverage": "All current returned D/S/T records for this selector, not all nearby postcodes"
   },
@@ -25,17 +25,17 @@
     "filter": {
       "town": "FLEET"
     },
-    "rows": 23004,
-    "expected_count": 23004,
-    "sha256": "5995bb4c77161ec1245bf7735e86c16de2464ca087062eb77ebe895d834f5bb8",
+    "rows": 23061,
+    "expected_count": 23061,
+    "sha256": "f764e30c7daafec45a3a497f9348ec0dc0643b8d4cecae9b626bce1c8cc4484a",
     "response_sha256": [
       "d7d9d157b5c5cb4c7242e1eb3f54ab39c568f1ca299eb94f8d5e45f1c00b2597",
-      "9b9d2ddb4c8e5fcdfec7bd28c3071465e1d5d058bc8cbb713df699c8cff2fe22",
-      "4dcc17578c1e307dd11257d89cfdf147cffba2420c7e00c1c226b83afeeae7d7",
-      "2b45d984481487d5fc101a55025d0c91c87aeed9c77dedd011d82ed206b9bf75",
-      "0185dc2b705f001bb40dc99ce317a0c8d045ea06a1b3cf4e4fadbd86b07ca5af"
+      "a83bfe47fcd22e5aa326249c75654deb7a38650b661f518f837d62202de429b9",
+      "68a53cdd03e334710e38ceef6d0820f305e6d4ce27f137853c183d20651d4d20",
+      "870c559f7ec1205a96ebaf17ada520a61ad74078ef8cc91f64bc0b5e89bbc8c5",
+      "6dac6f4204213fb8e1353cbb78f85fdabb2097e2500f6369b9379053a7e89488"
     ],
-    "retrieved": "2026-11-23T19:29:19.533140+00:00",
+    "retrieved": "2026-12-07T21:04:11.828468+00:00",
     "format": "PPD column projection of official current linked-data records",
     "coverage": "All current returned D/S/T records for this selector, not all nearby postcodes"
   },
@@ -45,18 +45,18 @@
     "filter": {
       "town": "HITCHIN"
     },
-    "rows": 29449,
-    "expected_count": 29449,
-    "sha256": "d028f04e888ef3c87110bff7fbfd6f6bc9f172a5fe2528ad8d4b6778d8af08a9",
+    "rows": 29538,
+    "expected_count": 29538,
+    "sha256": "a0a97a962ec3803be629037af3636699cb98bbcf423d341f3b0bdf9f29dd09c4",
     "response_sha256": [
       "22509f92fcf6477409c85de17170e31fdd719a81b883e2bd99c3fd8eaaf0dba7",
       "352779268f35ba810d44290ad88ed93f4596eee01ba70a8052b3da7b7f3f520d",
-      "3a5e371d2f1ecea1c2e877b95ee69ff4da4ba8f1a4940dc704edbfd16962448c",
-      "c898e3950600d8c3aeb636fdba5cacbb691d5167a15aebf179e755fbf2fd24e3",
-      "e64d0734405e802e6fc81870629508c789ea3ed5810c3638d4afdbeb6c0428a9",
-      "70b0d3ff37ef06f23be4c4693c054b947a389f52ec0e2a972d83be73cb86e582"
+      "fc9da991a0438cdc46d93186d158c981e29f9d84bea06ddaeedab03f9a99df17",
+      "d660ee3b12c0b266772269da1118fe2de408a1112e94364bad4f436d068de9a3",
+      "d531eea703231f3d82056a4c973d0bc232ee9bc2e4e5f4319aa5189ce9643bfd",
+      "cd198918dbd9bcfea6a10a7cb5688248a952bd5bcffa1473cf7e3abc5fe5a8bf"
     ],
-    "retrieved": "2026-11-23T19:30:08.920999+00:00",
+    "retrieved": "2026-12-07T21:07:29.767175+00:00",
     "format": "PPD column projection of official current linked-data records",
     "coverage": "All current returned D/S/T records for this selector, not all nearby postcodes"
   },
@@ -66,19 +66,19 @@
     "filter": {
       "town": "LEIGHTON BUZZARD"
     },
-    "rows": 34394,
-    "expected_count": 34394,
-    "sha256": "a8c62c4c220d52da203e293203ebab6b2400f47f1250752d1d087c05f161ebad",
+    "rows": 34509,
+    "expected_count": 34509,
+    "sha256": "4e25b41c9ecfd0d5f0f37196498dfa1f57815ae0be6924091dff873153f0d60a",
     "response_sha256": [
       "331936df3a847df3db5d971abe857fba1f5614bda65333069cf6d33f2993e882",
-      "c08e422500161f8010350d509b256cd1a249b209b93cdfe65d6fd351e01a3381",
-      "21d7d00397a9b672cbdba27107684c5f073d381c667d07f7ab486e78888ab94b",
-      "13e78032b4c894b1b34035ad3b36b7d7db94194e9ccdcc6c01bc2ecd28817f88",
-      "fef1e90983e85590a05f06bbc9d78c9784db59636fe0b9636eabd1c8132895df",
-      "fcb8418b97dff5dc8dad21fb6770470861d65d27aad4dff0f7b2fb695fdde23f",
-      "8c54e9e67c5c9270fa79cbc4eb15cabf55322fab7a9fe3edf43d49eff5b79c8f"
+      "f37c7305e533b12d40ee331c089319fa8cb31ec5aff2db8f1e1833eab252eef6",
+      "01dcd5ca1de2e6c0ccbe32a85af04ba8365317cb44478425fcb7dc7853cee8ad",
+      "8b7b6e69af52e1a682fa63b28b1a886013672a5fefbe159a5ed8243a47c8b012",
+      "004adac586b90465542a85df31baf3c872f83f12758bdf74e96717cabf703080",
+      "9c14b05569347aa3a01708f0e80b115eb1cabfde56add4f2dc6fe176bfb331ee",
+      "4648d68f4e89f1f173b3ae926d47791875db600f5f4b2c163c2c6d62fb23009f"
     ],
-    "retrieved": "2026-11-23T19:31:16.087164+00:00",
+    "retrieved": "2026-12-07T21:09:31.650832+00:00",
     "format": "PPD column projection of official current linked-data records",
     "coverage": "All current returned D/S/T records for this selector, not all nearby postcodes"
   },
@@ -88,14 +88,14 @@
     "filter": {
       "locality": "FLITWICK"
     },
-    "rows": 8464,
-    "expected_count": 8464,
-    "sha256": "36ef98e591ecf008d5594109c6c6779d3206818b8ac841f2ba08511aba3fd54c",
+    "rows": 8485,
+    "expected_count": 8485,
+    "sha256": "123f1bcb3621bd05e7a7222ac03e71415e40fca4eb89a383f8c2c06dca4d2997",
     "response_sha256": [
-      "729a0203613d2179e5d1b0904e4c7b7ee5286aa5806948097013d8bd9ee28ad9",
-      "28e58052216c0ee63728a6b44eabd645baa1c94a1b37a6520ee0a5eda10e20c2"
+      "69ea3c49f4994c2a5920ce3e890aa5123a7dd3a0046ade940fbd47b1d3f31e12",
+      "5ee8f1124b499217d5a6ed9111ad6304129019de9ed7751c7dfb16474261a681"
     ],
-    "retrieved": "2026-11-23T19:31:21.855196+00:00",
+    "retrieved": "2026-12-07T21:09:42.161957+00:00",
     "format": "PPD column projection of official current linked-data records",
     "coverage": "All current returned D/S/T records for this selector, not all nearby postcodes"
   }

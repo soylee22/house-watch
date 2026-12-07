@@ -4,19 +4,19 @@
   "filter": {
     "town": "LEIGHTON BUZZARD"
   },
-  "rows": 34394,
-  "expected_count": 34394,
-  "sha256": "a8c62c4c220d52da203e293203ebab6b2400f47f1250752d1d087c05f161ebad",
+  "rows": 34509,
+  "expected_count": 34509,
+  "sha256": "4e25b41c9ecfd0d5f0f37196498dfa1f57815ae0be6924091dff873153f0d60a",
   "response_sha256": [
     "331936df3a847df3db5d971abe857fba1f5614bda65333069cf6d33f2993e882",
-    "c08e422500161f8010350d509b256cd1a249b209b93cdfe65d6fd351e01a3381",
-    "21d7d00397a9b672cbdba27107684c5f073d381c667d07f7ab486e78888ab94b",
-    "13e78032b4c894b1b34035ad3b36b7d7db94194e9ccdcc6c01bc2ecd28817f88",
-    "fef1e90983e85590a05f06bbc9d78c9784db59636fe0b9636eabd1c8132895df",
-    "fcb8418b97dff5dc8dad21fb6770470861d65d27aad4dff0f7b2fb695fdde23f",
-    "8c54e9e67c5c9270fa79cbc4eb15cabf55322fab7a9fe3edf43d49eff5b79c8f"
+    "f37c7305e533b12d40ee331c089319fa8cb31ec5aff2db8f1e1833eab252eef6",
+    "01dcd5ca1de2e6c0ccbe32a85af04ba8365317cb44478425fcb7dc7853cee8ad",
+    "8b7b6e69af52e1a682fa63b28b1a886013672a5fefbe159a5ed8243a47c8b012",
+    "004adac586b90465542a85df31baf3c872f83f12758bdf74e96717cabf703080",
+    "9c14b05569347aa3a01708f0e80b115eb1cabfde56add4f2dc6fe176bfb331ee",
+    "4648d68f4e89f1f173b3ae926d47791875db600f5f4b2c163c2c6d62fb23009f"
   ],
-  "retrieved": "2026-11-23T19:31:16.087164+00:00",
+  "retrieved": "2026-12-07T21:09:31.650832+00:00",
   "format": "PPD column projection of official current linked-data records",
   "coverage": "All current returned D/S/T records for this selector, not all nearby postcodes"
 }

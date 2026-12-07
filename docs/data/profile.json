@@ -1,24 +1,25 @@
 {
-  "sales_count": 119986,
-  "model_supported_rows": 117906,
+  "sales_count": 120348,
+  "model_supported_rows": 118152,
   "excluded_from_model": {
-    "additional category B": 2080
+    "additional category B": 2107,
+    "no published type/area/month HPI": 89
   },
   "first_date": "1995-01-02",
-  "last_date": "2026-09-28",
+  "last_date": "2026-10-29",
   "by_market": {
-    "Didcot": 19044,
-    "Didcot surrounds": 5631,
-    "Fleet": 13759,
-    "Fleet surrounds": 9245,
-    "Hitchin": 14493,
-    "Hitchin surrounds": 14956,
-    "Linslade": 7307,
-    "Leighton Buzzard context": 27087,
-    "Flitwick": 8464
+    "Didcot": 19087,
+    "Didcot surrounds": 5668,
+    "Fleet": 13796,
+    "Fleet surrounds": 9265,
+    "Hitchin": 14525,
+    "Hitchin surrounds": 15013,
+    "Linslade": 7326,
+    "Leighton Buzzard context": 27183,
+    "Flitwick": 8485
   },
   "latest_hpi_month": "2026-09",
-  "source_snapshot": "2026-11-23",
+  "source_snapshot": "2026-12-07",
   "hpi_release": "2026-11-18",
   "source_vintage": "Current linked-data snapshot, with a separately dated HPI release"
 }
